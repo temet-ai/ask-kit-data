@@ -9,6 +9,7 @@ cite = "the file, the column, and the row number (_row) or the count the answer 
 instructions = "instructions.md"
 bench = "bench/questions.json"
 acts = ["data.write", "data.sql with a statement that writes (COPY ... TO, CREATE, INSERT; needs duckdb)"]
+fits = ["*.csv", "*.tsv", "*.jsonl", "*.ndjson", "*.parquet", "*.xlsx", "*.xls", "*.ods", "*.csv.gz", "*.tsv.gz", "*.jsonl.gz"]
 
 [[settings]]
 key = "WORKDIR"
